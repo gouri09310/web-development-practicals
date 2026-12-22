@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: Verdana, sans-serif; max-width: 600px; margin: 0 auto; padding: 24px; background: #f3f6fb; color: #1d2939; }
+    h1, h2 { color: #1f4e79; }
+    form, fieldset { background: #fff; }
+    form { padding: 20px; border: 1px solid #c5d3e8; border-radius: 6px; }
+    label { display: block; margin-top: 14px; }
+    input:not([type="radio"]), select { width: 100%; box-sizing: border-box; padding: 8px; margin-top: 4px; }
+    fieldset { margin-top: 14px; border: 1px solid #c5d3e8; }
+    fieldset label { display: inline-block; margin: 0 16px 0 0; }
+    button { margin-top: 18px; padding: 10px 24px; background: #1f4e79; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: 1px solid #c5d3e8; padding: 10px; text-align: left; }
+    th { background: #1f4e79; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+
+  <form action="#" method="post">
+    <label for="name">Full name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Enter a 10-digit phone number" required>
+
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male" required> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </fieldset>
+
+    <label for="course">Course</label>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option>
+      <option>BCA</option>
+      <option>B.Sc. Computer Science</option>
+      <option>B.Tech</option>
+      <option>BBA</option>
+      <option>B.Com</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Registered Students</h2>
+  <table>
+    <thead>
+      <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Aarav Kumar</td><td>101</td><td>BCA</td></tr>
+      <tr><td>Priya Singh</td><td>102</td><td>B.Sc. Computer Science</td></tr>
+      <tr><td>Rahul Verma</td><td>103</td><td>B.Tech</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>
