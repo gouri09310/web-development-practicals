@@ -1,0 +1,15 @@
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { margin: 0; font-family: Verdana, sans-serif; background: #f4f5fb; color: #25233a; line-height: 1.6; }
+h1, h2, h3 { font-family: Georgia, serif; }
+nav { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 12px; background: #312e81; }
+nav a { color: white; text-decoration: none; padding: 4px 10px; border-radius: 4px; }
+nav a:hover { background: #fbbf24; color: #25233a; }
+header { text-align: center; padding: 40px 20px; background: #e0e7ff; }
+header img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; border: 5px solid #312e81; }
+button { padding: 10px 22px; border: 0; border-radius: 4px; background: #312e81; color: white; cursor: pointer; }
+main { max-width: 750px; margin: 0 auto; padding: 20px; }
+section { background: white; margin-bottom: 20px; padding: 8px 20px 16px; border-left: 5px solid #312e81; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #c7c9e0; padding: 8px; text-align: left; }
+ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+li { background: #e0e7ff; padding: 6px 16px; border-radius: 20px; }
